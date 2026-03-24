@@ -3,9 +3,11 @@ import axios from "axios";
 let cache = null;
 let lastFetch = 0;
 
+/* FORZANDO CAMBIOS */
+
 export default async function handler(req, res) {
     const now = Date.now();
-
+  
     // 1. Cache (Ten en cuenta que en Vercel esto es temporal por ser Serverless)
     if (cache && (now - lastFetch < 60 * 60 * 1000)) {
         return res.status(200).json(cache);
