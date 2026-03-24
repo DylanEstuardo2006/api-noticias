@@ -1,4 +1,4 @@
-/* import axios from "axios";
+ import axios from "axios";
 
 let cache = null;
 
@@ -37,7 +37,4 @@ export default async function handler(req, res) {
         res.status(500).json({ error: "Error al obtener noticias"});
     }
 }
-    */
-export default function handler(req, res) {
-  res.status(200).json({ mensaje: "¡La API funciona!" });
-}
+
