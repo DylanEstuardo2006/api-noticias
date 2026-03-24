@@ -33,7 +33,7 @@ export default async function handler(req, res) {
             imagen: n.urlToImage || "",
             fuente: n.source ? n.source.name : "Fuente desconocida",
             // 3. OJO: Cambié 'publishedAT' por 'publishedAt' (la 't' final es minúscula en la API)
-            fecha: n.publishedAt 
+            fecha: n.publishedAt
         }));
 
         cache = noticias;
